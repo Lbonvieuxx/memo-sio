@@ -2,8 +2,12 @@
 
 Ce memo aide les **nouveaux étudiants**. Il a été rédigé en *première année*.
 
+![Aperçu](images/apercu.png)
+
 ## Au sommaire 
 
-- Linux
-- PHP 
+- [Linux](linux.md)
+- [PHP](php.md)
 - SQL
+
+## [Pour aller plus loin](https://php.net)
