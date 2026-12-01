@@ -8,7 +8,7 @@
 
 ## Le code
 
-```
+```php
 <?php
 $prenom = "Alex";
 echo "Bonjour" . $prenom;
